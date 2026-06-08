@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleeza Dental Clinic | Professional Dental Care Secunderabad</title>
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0369a1;
+            --secondary: #0f172a;
+            --light: #f8fafc;
+            --text: #334155;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            margin-left: 2rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%);
+            padding: 10rem 2rem 6rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: var(--text);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background: #1e293b;
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--secondary);
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--light);
+            padding: 2.5rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 4rem;
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 15px;
+        }
+
+        .info-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item h4 {
+            color: var(--primary-dark);
+            margin-bottom: 0.3rem;
+        }
+
+        .info-item a {
+            color: var(--text);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .info-item a:hover {
+            color: var(--primary);
+        }
+
+        footer {
+            background: var(--secondary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 5rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Aleeza <span>Dental Clinic</span></div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Smile, Our Priority</h1>
+            <p>Welcome to Aleeza Dental Clinic. Providing comprehensive, gentle, and modern dental care families trust in Malkajgiri and Secunderabad.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn">Book an Appointment</a>
+                <a href="tel:+918885172214" class="btn btn-secondary">📞 Call Clinic</a>
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>General Dentistry</h3>
+                <p>Routine check-ups, deep cleanings, and digital diagnostics to ensure your teeth and gums stay perfectly healthy.</p>
+            </div>
+            <div class="service-card">
+                <h3>Root Canal Therapy</h3>
+                <p>Advanced, virtually painless root canal treatments designed to save your natural teeth and relieve pain.</p>
+            </div>
+            <div class="service-card">
+                <h3>Orthodontics & Braces</h3>
+                <p>Clear aligners and modern braces to straighten misaligned teeth and design your perfect, confident smile.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cosmetic Smile Makeovers</h3>
+                <p>Professional teeth whitening, porcelain veneers, and composite bonding to transform the aesthetics of your smile.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Our Clinic</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">At Aleeza Dental Clinic, we combine state-of-the-art dental technology with a warm, patient-first approach. Whether you require a routine scaling, advanced root canal treatment, or a complete cosmetic smile enhancement, our expert team ensures your visit is comfortable and stress-free.</p>
+            <p style="font-size: 1.1rem;">Conveniently operating within the Nirmata Diabetes Care facility, we provide a holistic environment to manage both your systemic health and oral wellness perfectly.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Visit Us Today</h2>
+        <div class="contact-container">
+            <div>
+                <h3>Contact Information</h3>
+                <p style="margin-bottom: 2rem;">Reach out to schedule an immediate consultation or drop by during clinic hours.</p>
+                
+                <div class="info-item">
+                    <h4>📞 Phone Numbers</h4>
+                    <p>
+                        <a href="tel:+928688815004">+92 86888 15004</a><br>
+                        <a href="tel:+918885172214">+91 88851 72214</a>
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h4>📍 Clinic Address</h4>
+                    <p>Aleeza Dental Clinic,<br>
+                    c/o Nirmata Diabetes Care,<br>
+                    14-226, Mirjalguda, PVN Colony,<br>
+                    Malkajgiri, Secunderabad, Telangana 500047</p>
+                </div>
+                
+                <div class="info-item">
+                    <h4>⏰ Timings</h4>
+                    <p>Monday - Saturday: 10:00 AM - 8:00 PM<br>
+                    Sunday: By Appointment Only</p>
+                </div>
+            </div>
+            <div>
+                <h3>Location & Convenience</h3>
+                <p style="margin-bottom: 1.5rem;">Located centrally at Mirjalguda inside the landmark Nirmata Diabetes Care building, our clinic offers easy accessibility, ample parking, and full wheelchair access for patients.</p>
+                <a href="https://maps.google.com" target="_blank" class="btn" style="background: var(--secondary);">Open in Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aleeza Dental Clinic. All Rights Reserved. | Malkajgiri, Secunderabad</p>
+    </footer>
+
+</body>
+</html>
